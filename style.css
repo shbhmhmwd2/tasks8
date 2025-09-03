@@ -1,0 +1,72 @@
+
+* {
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    letter-spacing: 1px;
+}
+#road{
+    background-image: url(road.jpg);
+    height: 25vh;
+    display: flex;
+    align-items: center;
+    padding-left: 50px;
+    i{
+        font-size: 82px;
+        color: #fff;
+        animation-duration: 5s;
+        position: relative;
+        animation-name: fa-bounce;
+        animation-iteration-count: infinite;
+        animation-timing-function: linear;
+    }
+}
+@keyframes fa-bounce{
+    0%{
+        left:10px
+    }
+    5%{
+        color: blue;
+    }
+    10%{
+        color: #fff;
+    }
+    20%{
+        color: blue;
+    }
+    25%{
+        color: #fff;
+    }
+    35%{
+        color: blue;
+    }
+    40%{
+        color: #fff;
+    }
+    50%{
+        color: blue;
+    }
+    55%{
+        color: #fff;
+    }
+    65%{
+        color: blue;
+    }
+    70%{
+        color: #fff;
+    }
+    80%{
+        color: blue;
+    }
+    85%{
+        color: #fff;
+    }
+    95%{
+        color: blue;
+    }
+    100%{
+        color: #fff;
+        left: 80vw;
+    }
+}
